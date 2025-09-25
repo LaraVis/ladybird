@@ -28,7 +28,7 @@ At the moment, many core library support components are inherited from SerenityO
 - LibMedia: Audio and video playback
 - LibCore: Event loop, OS abstraction layer
 - LibIPC: Inter-process communication
-
+Contributed small doc fix — thanks!
 ## How do I build and run this?
 
 See [build instructions](Documentation/BuildInstructionsLadybird.md) for information on how to build Ladybird.
